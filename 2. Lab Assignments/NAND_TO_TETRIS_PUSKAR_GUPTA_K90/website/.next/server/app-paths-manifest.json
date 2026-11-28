@@ -1,0 +1,7 @@
+{
+  "/page": "app/page.js",
+  "/submission/page": "app/submission/page.js",
+  "/part-b/page": "app/part-b/page.js",
+  "/part-a/page": "app/part-a/page.js",
+  "/part-c/page": "app/part-c/page.js"
+}
